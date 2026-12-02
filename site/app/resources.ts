@@ -976,6 +976,23 @@ export const resources: Resource[] = [
     ]
   },
   {
+    "id": "learning-through-correction",
+    "title": "Learning through correction",
+    "kind": "web",
+    "sourceUrl": "https://x.com/mscizzz/status/2127138717294883261",
+    "added": "2026-12-02",
+    "status": "reference",
+    "topics": [
+      "productivity",
+      "learning"
+    ],
+    "summary": "A Chinese-language recap of this post describes two Spanish learners: one struggles to order coffee despite a long practice streak, while another negotiates a boiler repair with imperfect grammar. The examples illustrate how real conversations expose gaps that familiar exercises can hide.",
+    "whySaved": [
+      "A concrete practice idea for language learning: try a real task, notice where communication breaks down, then practice that part again."
+    ],
+    "highlights": []
+  },
+  {
     "id": "lets-reproduce-gpt-2-124m",
     "title": "Let's reproduce GPT-2 (124M)",
     "kind": "video",

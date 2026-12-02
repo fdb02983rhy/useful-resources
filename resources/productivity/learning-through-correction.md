@@ -1,18 +1,18 @@
 ---
 id: learning-through-correction
-title: Learning through correction
-kind: web
+title: Learn Anything So Fast People Think You’re Cheating
+kind: article
 source_url: https://x.com/mscizzz/status/2127138717294883261
 added: 2026-12-02
 status: reference
 topics: [productivity, learning]
 ---
 
-# Learning through correction
+# Learn Anything So Fast People Think You’re Cheating
 
 ## Summary
 
-A Chinese-language recap of this post describes two Spanish learners: one struggles to order coffee despite a long practice streak, while another negotiates a boiler repair with imperfect grammar. The examples illustrate how real conversations expose gaps that familiar exercises can hide.
+The author contrasts two Spanish learners: one struggles to order coffee despite a long practice streak, while another negotiates a boiler repair with imperfect grammar. The examples illustrate how real conversations expose gaps that familiar exercises can hide.
 
 ## Why this was saved
 
@@ -20,8 +20,8 @@ A Chinese-language recap of this post describes two Spanish learners: one strugg
 
 ## Notes
 
-- The recap also describes explaining material from memory and recording corrections received during practice.
-- The original X text could not be retrieved. This summary follows the linked recap and treats the examples as anecdotes.
+- The article also describes explaining material from memory and recording corrections received during practice.
+- Article text was retrieved through FxTwitter. The language-learning examples are personal anecdotes.
 
 ## Source
 

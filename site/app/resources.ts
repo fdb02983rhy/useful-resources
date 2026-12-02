@@ -977,8 +977,8 @@ export const resources: Resource[] = [
   },
   {
     "id": "learning-through-correction",
-    "title": "Learning through correction",
-    "kind": "web",
+    "title": "Learn Anything So Fast People Think You’re Cheating",
+    "kind": "article",
     "sourceUrl": "https://x.com/mscizzz/status/2127138717294883261",
     "added": "2026-12-02",
     "status": "reference",
@@ -986,7 +986,7 @@ export const resources: Resource[] = [
       "productivity",
       "learning"
     ],
-    "summary": "A Chinese-language recap of this post describes two Spanish learners: one struggles to order coffee despite a long practice streak, while another negotiates a boiler repair with imperfect grammar. The examples illustrate how real conversations expose gaps that familiar exercises can hide.",
+    "summary": "The author contrasts two Spanish learners: one struggles to order coffee despite a long practice streak, while another negotiates a boiler repair with imperfect grammar. The examples illustrate how real conversations expose gaps that familiar exercises can hide.",
     "whySaved": [
       "A concrete practice idea for language learning: try a real task, notice where communication breaks down, then practice that part again."
     ],

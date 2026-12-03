@@ -1247,6 +1247,24 @@ export const resources: Resource[] = [
     ]
   },
   {
+    "id": "poteto-ambitious-prompts",
+    "title": "Ambitious prompts for coding agents",
+    "kind": "web",
+    "sourceUrl": "https://x.com/poteto/status/2126754224843473374",
+    "added": "2026-12-03",
+    "status": "reference",
+    "topics": [
+      "agentic-engineering",
+      "software-development",
+      "testing"
+    ],
+    "summary": "In this short post, @poteto proposes four stretch goals for a coding agent. Two focus on efficiency: a hundredfold speedup and halving a codebase while preserving behavior. The other two focus on correctness: deriving property tests from past bug fixes and identifying implicit invariants to prove or disprove.",
+    "whySaved": [
+      "A starting point for turning a project's bug history into properties that should hold for future inputs."
+    ],
+    "highlights": []
+  },
+  {
     "id": "poteto-building-trust-in-coding-agents",
     "title": "Building Trust in Coding Agents — Lauren's Production Workflow",
     "kind": "video",

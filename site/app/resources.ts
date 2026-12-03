@@ -1944,5 +1944,22 @@ export const resources: Resource[] = [
       "Oz extends the model to programmable cloud agents that can run concurrently from triggers, schedules, integrations, an SDK, or a CLI, with activity tracking and auditability.",
       "Warp supports macOS, Windows, and Linux on both x86-64 and ARM64 where documented."
     ]
+  },
+  {
+    "id": "your-ambition-is-your-agents-bottleneck",
+    "title": "Your Ambition is your Agent's Bottleneck.",
+    "kind": "article",
+    "sourceUrl": "https://x.com/addyosmani/status/2128026328871952420",
+    "added": "2026-12-03",
+    "status": "reference",
+    "topics": [
+      "agentic-engineering",
+      "software-development"
+    ],
+    "summary": "Addy Osmani argues that teams can underestimate coding agents when they only assign small tasks. He proposes trying a larger product goal with explicit constraints and a way to judge the result. As the cost of generating work falls, teams still need to verify it and decide what deserves to ship.",
+    "whySaved": [
+      "A planning exercise for teams using agents: if implementation cost a tenth as much, what goal would you choose, and how would you tell whether the result was worth shipping?"
+    ],
+    "highlights": []
   }
 ];

@@ -1247,6 +1247,24 @@ export const resources: Resource[] = [
     ]
   },
   {
+    "id": "poteto-agent-instruction-audit",
+    "title": "Auditing repository instructions for coding agents",
+    "kind": "web",
+    "sourceUrl": "https://x.com/poteto/status/2128595523787431957",
+    "added": "2026-12-04",
+    "status": "reference",
+    "topics": [
+      "agentic-engineering",
+      "software-development",
+      "testing"
+    ],
+    "summary": "@poteto shares a prompt for reviewing the instructions a repository gives coding agents. It asks the agent to identify prose that duplicates code, encode enforceable rules in types or automated checks, and measure how much the remaining guidance helps on real tasks.",
+    "whySaved": [
+      "A repeatable experiment for deciding which parts of a growing AGENTS.md or skill library justify their use of the model's context window."
+    ],
+    "highlights": []
+  },
+  {
     "id": "poteto-ambitious-prompts",
     "title": "Ambitious prompts for coding agents",
     "kind": "web",

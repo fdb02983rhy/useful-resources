@@ -298,6 +298,23 @@ export const resources: Resource[] = [
     ]
   },
   {
+    "id": "buffett-through-the-years",
+    "title": "Warren: Buffett Through the Years",
+    "kind": "collection",
+    "sourceUrl": "https://12mv2.com/wp-content/uploads/2023/05/web_v31.pdf",
+    "added": "2026-12-05",
+    "status": "reference",
+    "topics": [
+      "investing",
+      "business"
+    ],
+    "summary": "Kevin G compiled Warren Buffett's partnership and shareholder letters, Berkshire Hathaway annual meeting transcripts, opinion pieces, correspondence, and interviews into a single PDF. The contents group documents by source and date.",
+    "whySaved": [
+      "Compare how Buffett explained a topic in a shareholder letter with how he answered investors' questions at an annual meeting."
+    ],
+    "highlights": []
+  },
+  {
     "id": "claude-platform-cost-optimization",
     "title": "Reducing cost and improving performance with Claude Platform",
     "kind": "article",

@@ -1082,6 +1082,24 @@ export const resources: Resource[] = [
     ]
   },
   {
+    "id": "liquid-glass-ui",
+    "title": "Liquid Glass UI",
+    "kind": "repository",
+    "sourceUrl": "https://github.com/bilalgursen/liquid-glass",
+    "added": "2026-12-07",
+    "status": "reference",
+    "topics": [
+      "frontend-development",
+      "design",
+      "react"
+    ],
+    "summary": "A collection of React components that render glass effects with WebGL2. Each component pairs a visual effect with an interaction: a lens moves between tabs, a thumb slides to confirm an action, and an async button merges its arrow into the button body while work runs.",
+    "whySaved": [
+      "A concrete example of how to pair custom rendering with the interaction behaviors provided by Vercel UI SDK."
+    ],
+    "highlights": []
+  },
+  {
     "id": "llm-evaluation-guidebook",
     "title": "The LLM Evaluation Guidebook",
     "kind": "web",

@@ -715,6 +715,23 @@ export const resources: Resource[] = [
     ]
   },
   {
+    "id": "freehire",
+    "title": "freehire",
+    "kind": "tool",
+    "sourceUrl": "https://freehire.me/",
+    "added": "2026-12-07",
+    "status": "reference",
+    "topics": [
+      "careers",
+      "developer-tools"
+    ],
+    "summary": "An open-source search engine for tech jobs. According to its homepage, freehire indexes openings from company career boards, removes duplicate listings, and tags jobs by technology stack, seniority, and location.",
+    "whySaved": [
+      "A way to look for narrowly defined roles across employers, such as senior Go positions in Europe, and repeat the search from an AI assistant or script."
+    ],
+    "highlights": []
+  },
+  {
     "id": "grill-me",
     "title": "Grill Me",
     "kind": "tool",

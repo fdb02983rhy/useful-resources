@@ -732,6 +732,24 @@ export const resources: Resource[] = [
     "highlights": []
   },
   {
+    "id": "google-cloud-production-agent-loops",
+    "title": "How Google engineers build production AI agent loops",
+    "kind": "article",
+    "sourceUrl": "https://x.com/googlecloudtech/status/2129999268446400616",
+    "added": "2026-12-08",
+    "status": "reference",
+    "topics": [
+      "agentic-engineering",
+      "software-development",
+      "testing"
+    ],
+    "summary": "Google Cloud describes four layers around a coding agent's tool-use loop. Learn supplies relevant context and remembers progress. Guard runs the code against deterministic checks. Review brings in an independent critic and visual inspection. Score evaluates the harness across tasks as its instructions, tools, or model change.",
+    "whySaved": [
+      "A guide for diagnosing agent failures: an off-screen button can survive a DOM test but show up in a screenshot, while a session trace can reveal whether the agent ran the test at all."
+    ],
+    "highlights": []
+  },
+  {
     "id": "grill-me",
     "title": "Grill Me",
     "kind": "tool",

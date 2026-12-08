@@ -1660,6 +1660,23 @@ export const resources: Resource[] = [
     ]
   },
   {
+    "id": "stitch-loop",
+    "title": "Stitch Loop",
+    "kind": "tool",
+    "sourceUrl": "https://stitch.google.com/loop",
+    "added": "2026-12-08",
+    "status": "reference",
+    "topics": [
+      "productivity",
+      "software-development"
+    ],
+    "summary": "Google describes Stitch Loop as a tool for choosing one priority from several signals, shipping a fix, and monitoring the associated metric.",
+    "whySaved": [
+      "A reference for product teams that want to connect a proposed change to an observable outcome."
+    ],
+    "highlights": []
+  },
+  {
     "id": "syft",
     "title": "Syft",
     "kind": "repository",

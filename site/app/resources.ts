@@ -1950,6 +1950,24 @@ export const resources: Resource[] = [
     ]
   },
   {
+    "id": "unhobbling-agent-harnesses",
+    "title": "Unhobbling agent harnesses",
+    "kind": "article",
+    "sourceUrl": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+    "added": "2026-12-09",
+    "status": "reference",
+    "topics": [
+      "agentic-engineering",
+      "software-development",
+      "testing"
+    ],
+    "summary": "Lance Martin examines how rules added to compensate for earlier Claude models can persist after an upgrade. He recommends testing whether each instruction, tool, or review step still improves results, giving the agent accurate time and token budgets, and checking finished work against explicit criteria.",
+    "whySaved": [
+      "A guide for deciding which checks to keep after a model upgrade. Compare task scores and cost on the same workload before and after simplifying the harness."
+    ],
+    "highlights": []
+  },
+  {
     "id": "vercel-ui-sdk",
     "title": "Vercel UI SDK",
     "kind": "repository",

@@ -957,6 +957,24 @@ export const resources: Resource[] = [
     ]
   },
   {
+    "id": "katelyn-lesse-multiagent-engineering",
+    "title": "The new set of problems for engineers to solve",
+    "kind": "article",
+    "sourceUrl": "https://x.com/katelyn_lesse/status/2114542280535318557",
+    "added": "2026-12-10",
+    "status": "reference",
+    "topics": [
+      "agentic-engineering",
+      "software-development",
+      "security"
+    ],
+    "summary": "Katelyn Lesse examines four engineering problems that arise when many agents work together over long periods: running stateful workloads with unpredictable idle time, attributing and authorizing actions, isolating untrusted work, and monitoring and stopping the entire system.",
+    "whySaved": [
+      "A design-review question for delegated work: if an agent acts weeks after a user granted access, can an operator identify which agent acted, establish what the user authorized, and revoke the credentials still in use?"
+    ],
+    "highlights": []
+  },
+  {
     "id": "knip",
     "title": "Knip",
     "kind": "tool",

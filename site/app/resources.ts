@@ -1310,6 +1310,23 @@ export const resources: Resource[] = [
     ]
   },
   {
+    "id": "pirate-face",
+    "title": "Pirate Face",
+    "kind": "web",
+    "sourceUrl": "https://pirateface.co/",
+    "added": "2026-12-12",
+    "status": "reference",
+    "topics": [
+      "artificial-intelligence",
+      "peer-to-peer"
+    ],
+    "summary": "Pirate Face describes itself as a mirror for distributing AI models through torrents. Its homepage highlights checksum verification and continued access when a hosting location becomes unavailable.",
+    "whySaved": [
+      "A reference for exploring peer-to-peer distribution of model files and how downloaded copies can be checked for integrity."
+    ],
+    "highlights": []
+  },
+  {
     "id": "ponytail",
     "title": "Ponytail",
     "kind": "tool",

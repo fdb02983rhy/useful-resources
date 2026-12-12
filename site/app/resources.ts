@@ -732,6 +732,23 @@ export const resources: Resource[] = [
     "highlights": []
   },
   {
+    "id": "gabriel-master-prompt",
+    "title": "The master prompt (fix any vibecoded project)",
+    "kind": "article",
+    "sourceUrl": "https://x.com/gabriel1/status/2130749150522114306",
+    "added": "2026-12-12",
+    "status": "reference",
+    "topics": [
+      "agentic-engineering",
+      "software-development"
+    ],
+    "summary": "@gabriel1 shares a reusable prompt for revisiting a project after many rounds of AI-assisted changes. It asks the agent to reconstruct the user's goals from project conversations, compare alternative designs, identify accumulated complexity, and demonstrate that the simpler version still works.",
+    "whySaved": [
+      "A practical question for a rewrite review: which existing behaviors should tests capture before removing a branch, dependency, or abstraction?"
+    ],
+    "highlights": []
+  },
+  {
     "id": "google-cloud-production-agent-loops",
     "title": "How Google engineers build production AI agent loops",
     "kind": "article",

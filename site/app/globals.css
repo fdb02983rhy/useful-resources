@@ -107,7 +107,17 @@ select:focus-visible {
   border-bottom: 1px solid rgba(255, 255, 255, 0.18);
 }
 
+.wordmark::before {
+  content: "";
+  width: 32px;
+  height: 32px;
+  background: url("/library.svg") center / contain no-repeat;
+}
+
 .wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
   font-family: "Courier New", monospace;
   font-size: 13px;
   font-weight: 700;

@@ -38,6 +38,24 @@ export const resources: Resource[] = [
     ]
   },
   {
+    "id": "addy-osmani-claude-code-apps",
+    "title": "How I use Claude Code to build apps",
+    "kind": "article",
+    "sourceUrl": "https://x.com/addyosmani/status/2132737146096353512",
+    "added": "2026-12-17",
+    "status": "reference",
+    "topics": [
+      "agentic-engineering",
+      "software-development",
+      "testing"
+    ],
+    "summary": "Addy Osmani uses his browser snowboarding game Shred The Halls to illustrate how he builds apps with Claude Code. He describes the experience he wants, gives the agent a way to exercise the app, and turns recurring corrections into automated checks.",
+    "whySaved": [
+      "A practical question to ask after a manual intervention is what observation or test would have let the agent catch the problem itself."
+    ],
+    "highlights": []
+  },
+  {
     "id": "agentic-design-patterns",
     "title": "Agentic Design Patterns: A Hands-On Guide to Building Intelligent Systems",
     "kind": "repository",

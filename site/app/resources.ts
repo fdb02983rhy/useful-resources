@@ -733,6 +733,24 @@ export const resources: Resource[] = [
     ]
   },
   {
+    "id": "first-principles-thinking",
+    "title": "How to Use First Principles Thinking to Solve Any Problem",
+    "kind": "web",
+    "sourceUrl": "https://drive.google.com/file/d/1eQ8IVMu4n1jgxzu9iurKWq9SM7IHT02Z/view",
+    "added": "2026-12-17",
+    "status": "reference",
+    "topics": [
+      "productivity",
+      "problem-solving",
+      "learning"
+    ],
+    "summary": "An eight-page illustrated PDF about reasoning from first principles. It shows how to clarify a goal, distinguish verified facts from inherited assumptions, and build and test a simpler solution. Worked examples cover fitting exercise into a busy schedule and assessing whether a career change requires a paid course.",
+    "whySaved": [
+      "A one-page exercise for revisiting a stuck decision. Write down the problem, cross out unverified beliefs, then sketch three possible solutions using the facts that remain."
+    ],
+    "highlights": []
+  },
+  {
     "id": "freehire",
     "title": "freehire",
     "kind": "tool",

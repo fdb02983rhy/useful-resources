@@ -1619,6 +1619,24 @@ export const resources: Resource[] = [
     ]
   },
   {
+    "id": "rethinking-claude-code-best-practices",
+    "title": "Rethinking Claude Code best practices",
+    "kind": "article",
+    "sourceUrl": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+    "added": "2026-12-18",
+    "status": "reference",
+    "topics": [
+      "agentic-engineering",
+      "software-development",
+      "security"
+    ],
+    "summary": "The Claude Code team revisits four jobs developers handle during interactive sessions: steering the work, approving actions, checking results, and coordinating tasks. The guide explains how to handle those jobs when several sessions run for hours with limited supervision.",
+    "whySaved": [
+      "A practical audit for moving work to the cloud. Which protections run only on a developer's machine, and which checks will still catch a faulty change in a pull request?"
+    ],
+    "highlights": []
+  },
+  {
     "id": "rethinking-skills-and-prompts-for-gpt-6-astra",
     "title": "Rethinking skills and prompts for GPT-6 Astra",
     "kind": "article",

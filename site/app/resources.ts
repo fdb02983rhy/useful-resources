@@ -1070,6 +1070,24 @@ export const resources: Resource[] = [
     "highlights": []
   },
   {
+    "id": "kocer-ai-trading",
+    "title": "How to Use AI to Win at Trading",
+    "kind": "article",
+    "sourceUrl": "https://x.com/kocer_eth/status/2133591486788706469",
+    "added": "2026-12-19",
+    "status": "reference",
+    "topics": [
+      "investing",
+      "artificial-intelligence",
+      "risk-management"
+    ],
+    "summary": "This seven-image guide by @kocer_eth explores how to turn financial news into a measurable signal. It assigns language models a narrow reading task, tests their scores against later market outcomes, and places order execution and risk limits in separate code.",
+    "whySaved": [
+      "A worked example shows why a strategy can lose money despite getting 54% of calls right. With equal 1% gains and losses and a 0.10% round-trip cost, it takes a 55% hit rate to break even."
+    ],
+    "highlights": []
+  },
+  {
     "id": "l8-principals-agentic-engineering-workflow",
     "title": "L8 Principal's Agentic Engineering Workflow",
     "kind": "video",

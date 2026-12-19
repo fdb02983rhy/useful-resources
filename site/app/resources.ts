@@ -684,6 +684,24 @@ export const resources: Resource[] = [
     ]
   },
   {
+    "id": "elad-gil-ai-acceleration-2027",
+    "title": "AI 10X acceleration in 2027",
+    "kind": "article",
+    "sourceUrl": "https://x.com/eladgil/status/2133665154470683001",
+    "added": "2026-12-19",
+    "status": "reference",
+    "topics": [
+      "artificial-intelligence",
+      "business",
+      "investing"
+    ],
+    "summary": "Elad Gil argues that AI capabilities are advancing faster than people learn about them, and that deploying them in everyday work takes longer still. His outlook for 2027 explores how these delays could affect competition, company valuations, and the pace of scientific discovery.",
+    "whySaved": [
+      "A framework for examining uneven adoption. Do teams know what current models can do, and where have they actually changed how work gets done?"
+    ],
+    "highlights": []
+  },
+  {
     "id": "eli5-claude-plugin",
     "title": "ELI5 Claude Plugin",
     "kind": "tool",

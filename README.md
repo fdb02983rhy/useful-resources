@@ -34,3 +34,11 @@ the repository readable on GitHub and portable to other Markdown tools.
 The searchable frontend lives under [`site/`](site/). It supports full-text
 search, format and topic filters, sorting, and expanded note details. Run
 `npm --prefix site run sync` after resource notes change to refresh its generated data.
+
+## License
+
+This repository is licensed under the MIT + NO CLAUDE License (MITNC-1.0). See
+[LICENSE](LICENSE) for details.
+
+The PDFs in [`assets/pdfs/`](assets/pdfs/) are third-party works and are not covered
+by this license. All rights to them remain with their respective owners.

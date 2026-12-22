@@ -78,6 +78,24 @@ export const resources: Resource[] = [
     ]
   },
   {
+    "id": "agentic-engineering-language",
+    "title": "Agentic Engineering Language (AEL)",
+    "kind": "repository",
+    "sourceUrl": "https://github.com/0xff-ai/ael",
+    "added": "2026-12-22",
+    "status": "reference",
+    "topics": [
+      "agentic-engineering",
+      "software-architecture",
+      "developer-tools"
+    ],
+    "summary": "AEL lets teams record a repository's intent, architecture, expected behavior, and design rationale in typed KCL files under .ael/. It links those specifications to source files, symbols, labeled sections, and tests so coding agents can look up the rules for a change and check for drift.",
+    "whySaved": [
+      "A way to keep a design decision close to the code it governs. For example, a team can document why two components must stay independent and check whether an edit introduces a forbidden dependency."
+    ],
+    "highlights": []
+  },
+  {
     "id": "agentic-rl-workshop-part-1",
     "title": "AI Agent Workshop Tokyo 2026, Part 1: Agentic RL",
     "kind": "note",

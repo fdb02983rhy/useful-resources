@@ -1987,6 +1987,24 @@ export const resources: Resource[] = [
     ]
   },
   {
+    "id": "tla-ts",
+    "title": "TLA-ts",
+    "kind": "repository",
+    "sourceUrl": "https://github.com/aidenybai/tla-ts",
+    "added": "2026-12-22",
+    "status": "reference",
+    "topics": [
+      "developer-tools",
+      "formal-verification",
+      "typescript"
+    ],
+    "summary": "TLA-ts translates TypeScript and JavaScript into TLA+ and checks whether a sequence of operations can violate a stated property.",
+    "whySaved": [
+      "The README pairs a short TypeScript program with its generated TLA+ model, making it easy to see how a function becomes a state transition."
+    ],
+    "highlights": []
+  },
+  {
     "id": "togg53192-jailbreaks",
     "title": "Jailbreaks prompt collection",
     "kind": "repository",

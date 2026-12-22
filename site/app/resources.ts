@@ -351,6 +351,24 @@ export const resources: Resource[] = [
     "highlights": []
   },
   {
+    "id": "claude-business-models",
+    "title": "How to Make Actual F*CK YOU Money With Claude in 2027 (Full Guide)",
+    "kind": "article",
+    "sourceUrl": "https://x.com/densancar/status/2135043503075835908",
+    "added": "2026-12-22",
+    "status": "reference",
+    "topics": [
+      "artificial-intelligence",
+      "claude",
+      "entrepreneurship"
+    ],
+    "summary": "Deniz Sancar describes using Claude across eight businesses, from selling code, TikTok Shop and dropshipping to freelancing, digital marketing, content creation, apps and software.",
+    "whySaved": [
+      "The guide compares options by available time, capital and audience. Sancar suggests starting with one freelance client if you have no audience, or testing commerce through existing content if you already publish."
+    ],
+    "highlights": []
+  },
+  {
     "id": "claude-platform-cost-optimization",
     "title": "Reducing cost and improving performance with Claude Platform",
     "kind": "article",

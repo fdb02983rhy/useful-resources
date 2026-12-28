@@ -2354,6 +2354,24 @@ export const resources: Resource[] = [
     ]
   },
   {
+    "id": "waveking-astra-trading",
+    "title": "如何把 GPT-6.3 Astra 变成 24 小时自主交易员（附全部提示词）",
+    "kind": "article",
+    "sourceUrl": "https://x.com/waveking1314/status/2131802302554206231",
+    "added": "2026-12-28",
+    "status": "reference",
+    "topics": [
+      "investing",
+      "artificial-intelligence",
+      "risk-management"
+    ],
+    "summary": "WaveKing outlines a trading research workflow in Codex. An agent gathers market data, turns ideas into testable rules and runs historical simulations. A separate reviewer challenges the results before a human decides whether to proceed.",
+    "whySaved": [
+      "The guide explains why a research log should include failed trials. Seeing how many variants were tested helps a reviewer judge whether the best backtest could be a chance result."
+    ],
+    "highlights": []
+  },
+  {
     "id": "your-ambition-is-your-agents-bottleneck",
     "title": "Your Ambition is your Agent's Bottleneck.",
     "kind": "article",

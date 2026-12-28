@@ -959,6 +959,24 @@ export const resources: Resource[] = [
     "highlights": []
   },
   {
+    "id": "hand-claude-code-bigger-work",
+    "title": "How to hand Claude Code bigger work",
+    "kind": "article",
+    "sourceUrl": "https://x.com/addyosmani/status/2136723307953262903",
+    "added": "2026-12-28",
+    "status": "reference",
+    "topics": [
+      "agentic-engineering",
+      "claude-code",
+      "software-development"
+    ],
+    "summary": "Addy Osmani shares twelve practices for delegating larger engineering tasks to Claude Code. He covers defining the outcome, resolving open questions before implementation, running tests automatically and deciding in advance which changes need human review.",
+    "whySaved": [
+      "The guide offers a way to improve the next handoff. After a long task, identify one point where you had to intervene. If you repeatedly supplied test logs, for example, document how to run the tests and retrieve the output."
+    ],
+    "highlights": []
+  },
+  {
     "id": "herdr",
     "title": "Herdr",
     "kind": "tool",

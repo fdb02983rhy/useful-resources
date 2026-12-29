@@ -1372,6 +1372,24 @@ export const resources: Resource[] = [
     ]
   },
   {
+    "id": "llm-rl-post-training-primer",
+    "title": "A Primer on RL-Post-Training for LLMs !",
+    "kind": "article",
+    "sourceUrl": "https://x.com/gauravisnotme/status/2135783379501240609",
+    "added": "2026-12-29",
+    "status": "reference",
+    "topics": [
+      "deep-learning",
+      "reinforcement-learning",
+      "large-language-models"
+    ],
+    "summary": "Gaurav traces how language models learn from feedback after pretraining. The article compares reinforcement learning from human feedback (RLHF) with direct preference optimization (DPO), then covers verifiable rewards, group relative policy optimization (GRPO) and training agents on multi-step tasks.",
+    "whySaved": [
+      "A useful way to compare the methods is to ask where the feedback comes from. A human might rank two answers, while a test suite can score several code samples for the same problem."
+    ],
+    "highlights": []
+  },
+  {
     "id": "marcos-hernanz-side-project-agents-md",
     "title": "Marcos Hernanz's Side-Project AGENTS.md",
     "kind": "web",

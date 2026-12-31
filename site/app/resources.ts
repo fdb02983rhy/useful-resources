@@ -817,6 +817,24 @@ export const resources: Resource[] = [
     ]
   },
   {
+    "id": "evals-how-to-know-whether-an-ai-system-works",
+    "title": "Evals: how to know whether an AI system actually works",
+    "kind": "article",
+    "sourceUrl": "https://x.com/sermakarevich/status/2106453816757354947",
+    "added": "2026-12-31",
+    "status": "reference",
+    "topics": [
+      "model-evaluation",
+      "artificial-intelligence",
+      "software-development"
+    ],
+    "summary": "Sergii Makarevych walks through evaluating an LLM application, starting with a single support ticket. He explains how to select representative inputs, identify recurring failures, choose graders and interpret results for systems with multiple components.",
+    "whySaved": [
+      "The guide helps teams decide what to test before shipping. A public benchmark can help compare models, while examples from the product reveal whether the full application handles the cases customers encounter."
+    ],
+    "highlights": []
+  },
+  {
     "id": "fast-ai",
     "title": "fast.ai",
     "kind": "web",

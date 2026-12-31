@@ -452,6 +452,24 @@ export const resources: Resource[] = [
     ]
   },
   {
+    "id": "claude-side-business-exit-plan",
+    "title": "How to Make Enough Money to Quit Your 9 to 5 With Claude in 2027 (Full Guide)",
+    "kind": "article",
+    "sourceUrl": "https://x.com/densancar/status/2137579877037469913",
+    "added": "2026-12-31",
+    "status": "reference",
+    "topics": [
+      "careers",
+      "entrepreneurship",
+      "claude"
+    ],
+    "summary": "Deniz Sancar lays out an eight-step plan for testing a side business while employed. He suggests calculating how much income would cover living costs, finding a first paying customer for one service and using Claude to draft proposals, client updates and invoice reminders.",
+    "whySaved": [
+      "The guide separates two decisions: whether someone will pay for a service and whether the income is reliable enough to leave a job. A first sale answers only the first question."
+    ],
+    "highlights": []
+  },
+  {
     "id": "cloudflare-security-audit",
     "title": "Cloudflare Security Audit Skill",
     "kind": "repository",

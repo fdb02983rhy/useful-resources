@@ -1047,6 +1047,24 @@ export const resources: Resource[] = [
     ]
   },
   {
+    "id": "how-to-win-in-your-20s",
+    "title": "How to win in your 20s (this applies to anyone ANY age)",
+    "kind": "article",
+    "sourceUrl": "https://x.com/gregisenberg/status/2012316514922201347",
+    "added": "2026-12-31",
+    "status": "reference",
+    "topics": [
+      "careers",
+      "personal-development",
+      "productivity"
+    ],
+    "summary": "Greg Isenberg offers 45 personal recommendations for exploring career options, building relationships and looking after your health. He encourages readers to try different kinds of work, learn skills across disciplines and keep a hobby outside work.",
+    "whySaved": [
+      "Isenberg singles out tip 45 as his favorite. He credits much of his progress to sticking with new pursuits through the awkward stage when other people can see him struggle."
+    ],
+    "highlights": []
+  },
+  {
     "id": "how-we-made-claude-ai-faster",
     "title": "How we made claude.ai 3x faster in two weeks",
     "kind": "article",

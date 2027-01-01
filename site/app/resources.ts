@@ -518,6 +518,24 @@ export const resources: Resource[] = [
     ]
   },
   {
+    "id": "coding-agent-verification-loop",
+    "title": "It's time to fix your agent's verification loop",
+    "kind": "article",
+    "sourceUrl": "https://x.com/bholmesdev/status/2138010573598032078",
+    "added": "2027-01-01",
+    "status": "reference",
+    "topics": [
+      "agentic-engineering",
+      "software-testing",
+      "formal-verification"
+    ],
+    "summary": "Ben Holmes describes how his team identified verification as a bottleneck in reviewing agent-generated code. He recommends trimming low-value tests, speeding up static checks and choosing additional checks based on the failures the current suite misses.",
+    "whySaved": [
+      "The guide matches testing techniques to concrete problems. A QA agent can navigate a user flow, property-based tests can explore unusual inputs, and a TLA+ model can reveal a race condition by exploring different orders of operations."
+    ],
+    "highlights": []
+  },
+  {
     "id": "consistent-frontend-stack-prompt",
     "title": "Consistent Frontend Stack Prompt",
     "kind": "note",

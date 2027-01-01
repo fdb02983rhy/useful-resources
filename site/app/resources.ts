@@ -1523,6 +1523,24 @@ export const resources: Resource[] = [
     ]
   },
   {
+    "id": "matt-pocock-agent-workflow-experiments",
+    "title": "Matt Pocock’s experiments with coding agents and delegation",
+    "kind": "note",
+    "sourceUrl": "https://x.com/mattpocockuk/status/2138921198729719829",
+    "added": "2027-01-01",
+    "status": "reference",
+    "topics": [
+      "agentic-engineering",
+      "formal-verification",
+      "code-review"
+    ],
+    "summary": "Matt Pocock shares seven updates from his paternity leave. He describes pairing formal specifications with property tests to catch drift, coordinating agents through Cookout and trying a review process where decisions require approval before work can proceed.",
+    "whySaved": [
+      "The linked pull request gives teams a concrete example of how to review design decisions separately from code changes. Pocock says the process still needs tuning."
+    ],
+    "highlights": []
+  },
+  {
     "id": "model-fingerprint-detector",
     "title": "Model Fingerprint Detector",
     "kind": "tool",

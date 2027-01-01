@@ -56,6 +56,24 @@ export const resources: Resource[] = [
     "highlights": []
   },
   {
+    "id": "a-golden-age-for-the-living",
+    "title": "A Golden Age for the Living",
+    "kind": "article",
+    "sourceUrl": "https://x.com/satyanadella/status/2137211713187713495",
+    "added": "2027-01-01",
+    "status": "reference",
+    "topics": [
+      "artificial-intelligence",
+      "ai-governance",
+      "history"
+    ],
+    "summary": "Drawing on Ada Palmer’s Inventing the Renaissance: The Myth of a Golden Age, Satya Nadella asks how people living through the rise of AI will experience it. He argues that the achievements later generations admire can obscure the hardships people faced at the time.",
+    "whySaved": [
+      "The essay suggests two questions to ask when a model improves on a benchmark. Whose daily life has improved, and how long did it take for the advance to reach them?"
+    ],
+    "highlights": []
+  },
+  {
     "id": "addy-osmani-claude-code-apps",
     "title": "How I use Claude Code to build apps",
     "kind": "article",

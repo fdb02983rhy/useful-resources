@@ -2001,6 +2001,24 @@ export const resources: Resource[] = [
     ]
   },
   {
+    "id": "software-ate-the-world",
+    "title": "Software Ate the World. Now It’s Starving to Death.",
+    "kind": "article",
+    "sourceUrl": "https://x.com/awilkinson/status/2127434438682542350",
+    "added": "2027-01-02",
+    "status": "reference",
+    "topics": [
+      "investing",
+      "artificial-intelligence",
+      "saas"
+    ],
+    "summary": "Andrew Wilkinson argues that AI could expand the use of software while shrinking the profits of software vendors. He examines how agents could reproduce features, move customer data between products and reduce the number of paid seats a company needs.",
+    "whySaved": [
+      "The essay suggests a question for evaluating a subscription business. If customers could move their data to a competitor in an afternoon, what would persuade them to renew?"
+    ],
+    "highlights": []
+  },
+  {
     "id": "sparks-of-weight-space-programming",
     "title": "Sparks of Weight-Space Programming",
     "kind": "article",

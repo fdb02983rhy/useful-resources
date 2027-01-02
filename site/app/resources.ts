@@ -388,6 +388,24 @@ export const resources: Resource[] = [
     ]
   },
   {
+    "id": "best-shape-in-2027",
+    "title": "How to Get in the Best Shape of Your Life in 2027",
+    "kind": "article",
+    "sourceUrl": "https://x.com/karlapexfit/status/2138190206591537250",
+    "added": "2027-01-02",
+    "status": "reference",
+    "topics": [
+      "health-and-fitness",
+      "strength-training",
+      "nutrition"
+    ],
+    "summary": "Karl Button outlines a fitness routine for people over 40 with busy schedules. He covers nutrition, resistance training, everyday movement and recovery, then shows how to simplify the routine when travel or long workdays disrupt it.",
+    "whySaved": [
+      "Button’s “Baseline Day” gives readers a way to plan for interruptions. For example, he pairs his usual upper and lower body workouts with a 14-minute alternative that requires no equipment and fits in a hotel room."
+    ],
+    "highlights": []
+  },
+  {
     "id": "buffett-through-the-years",
     "title": "Warren: Buffett Through the Years",
     "kind": "collection",
